@@ -1,2 +1,2 @@
-# bingo-zahlengenerator
+# zahlengenerator
 Informations- und Supportseite für die App Zahlengenerator
